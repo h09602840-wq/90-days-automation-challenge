@@ -4,7 +4,7 @@ total_task=5
 task_done=3
 
 task_left= total_task - task_done
-percent=task_done / task_left * 100
+percent=task_done / total_task * 100
 
 print("Name:",name)
 print(f"task work:{task_done}/{total_task}")
