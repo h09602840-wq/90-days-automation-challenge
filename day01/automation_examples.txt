@@ -1,0 +1,16 @@
+Day 01
+
+1. Class ka reminder
+Trigger: Roz subah 7 baje
+Process: Aaj ki timetable dekho
+Action: Telegram par message bhejo
+
+2. Assignment deadline alert
+Trigger: Deadline mein 1 din reh jaye
+Process: Sheet se pending assignments nikalo
+Action: Mujhe email bhejo
+
+3. trading setup alert
+Trigger: trading market open ho
+Process:  ik predefined setup form ho
+Action: Notificatom/trade lo

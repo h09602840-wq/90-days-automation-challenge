@@ -1,0 +1,5 @@
+Day01
+
+git add .
+git commit -m "Day 1: practice tasks"
+git push
