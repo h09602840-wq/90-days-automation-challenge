@@ -3,3 +3,8 @@ Day01
 git add .
 git commit -m "Day 1: practice tasks"
 git push
+
+day 02 
+Aaj seekha: data types, input() hamesha str deta hai, f-string ke format
+Kahan atka: f-string mein {} ko quotes ke andar likhna
+Kal: Day 3, lists, dictionaries, loops

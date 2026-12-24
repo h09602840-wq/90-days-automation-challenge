@@ -1,4 +1,4 @@
-"""name=input("Ur name!")
+name=input("Ur name!")
 
 city=input("city:")
 print(f"wlecome {name}! from {city}!") 
@@ -24,10 +24,5 @@ total=price * quantity
 tax= total * 17 / 100
 
 print("total payment",total)
-print("tax amount",tax) """
+print("tax amount",tax) 
 
-km = float(input("Kilometre : "))
-
-miles = km * 0.621371
-
-print(f"{km} km = {miles:.2f} miles")

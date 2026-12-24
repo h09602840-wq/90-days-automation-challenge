@@ -1,5 +1,5 @@
 Day 01
-
+Automation ke examples 
 1. Class ka reminder
 Trigger: Roz subah 7 baje
 Process: Aaj ki timetable dekho
